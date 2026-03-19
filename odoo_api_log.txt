@@ -1,0 +1,2 @@
+2026-03-02 22:38:35 ERROR: Missing required fields
+2026-03-02 22:40:54 ERROR: Missing required fields

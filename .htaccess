@@ -1,0 +1,100 @@
+RewriteEngine On
+
+
+
+
+
+
+
+# Serve PHP file internally for HTML links without changing URL
+
+
+
+RewriteRule ^index\.html$ index.php [L]
+
+
+
+RewriteRule ^blog\.html$ blog.php [L]
+RewriteRule ^blog_details\.html$ blog_details.php [L]
+
+
+
+
+
+RewriteRule ^industries\.html$ industries.php [L]
+
+
+
+RewriteRule ^contact\.html$ contact.php [L]
+
+
+
+RewriteRule ^ai\.html$ ai.php [L]
+
+RewriteRule ^bussus-crm\.html$ bussus-crm.php [L]
+
+RewriteRule ^bussus-go\.html$ bussus-go.php [L]
+
+RewriteRule ^bussus-estate\.html$ bussus-estate.php [L]
+
+
+
+
+
+RewriteRule ^bussus-sfa\.html$ bussus-sfa.php [L]
+
+RewriteRule ^ff\.html$ ff.php [L]
+
+RewriteRule ^odoo-case-studies\.html$ odoo-case-studies.php [L]
+
+RewriteRule ^odoo-resources\.html$ odoo-resources.php [L]
+
+
+
+RewriteRule ^odoo-solutions\.html$ odoo-solutions.php [L]
+
+
+
+RewriteRule ^odoo-services\.html$ odoo-services.php [L]
+
+RewriteRule ^odoo-services\.html$ odoo-services.php [L]
+
+RewriteRule ^odoo\.html$ odoo.php [L]
+
+RewriteRule ^products\.html$ products.php [L]
+
+
+
+RewriteRule ^salesforce-case-studies\.html$ salesforce-case-studies.php [L]
+
+RewriteRule ^salesforce-resources\.html$ salesforce-resources.php [L]
+
+RewriteRule ^salesforce-services\.html$ salesforce-services.php [L]
+
+RewriteRule ^salesforce-solutions\.html$ salesforce-solutions.php [L]
+
+
+
+
+
+
+
+RewriteRule ^salesforce\.html$ salesforce.php [L]
+
+RewriteRule ^odoo-services\.html$ odoo-services.php [L]
+
+RewriteRule ^odoo\.html$ odoo.php [L]
+
+RewriteRule ^products\.html$ products.php [L]
+
+
+
+
+
+
+
+
+
+
+
+RewriteRule ^salesforce\.html$ salesforce.php [L]
